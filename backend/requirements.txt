@@ -1,0 +1,10 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+python-dotenv==1.1.1
+slither-analyzer==0.11.3
+solc-select==1.1.0
+anthropic==0.67.0
+openai==1.108.1
+google-generativeai==0.8.3
+pydantic==2.11.7
+python-multipart==0.0.20
